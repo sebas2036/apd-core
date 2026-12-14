@@ -1,0 +1,33 @@
+---
+title: LagarLab Open Oenology Dataset
+homepage: https://www.kaggle.com/datasets/sebastianjasinsky/lagarlab-oenology-terroir-and-harvest-data-2026
+category: Agriculture
+description: Open reference tables for viticulture and winemaking - terroir chemistry profiles of 12 vineyard estates in Argentina, France and Spain, a 22-entry global wine harvest calendar, and commercial yeast and OIV/INV regulatory parameters. Three CSV files under CC BY 4.0.
+version: 2026
+keywords: wine, viticulture, oenology, winemaking, grape harvest, terroir, yeast, agriculture, dataset
+image:
+temporal: 2026
+spatial: Argentina, France, Spain, global
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification:
+data_quality: true
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+  - name: LagarLab
+    web: https://lagarlab.com/
+organization:
+  - name: LagarLab
+    web: https://lagarlab.com/
+issued_time: 2026.12
+sources:
+  - name: Kaggle dataset (CSV)
+    access_url: https://www.kaggle.com/datasets/sebastianjasinsky/lagarlab-oenology-terroir-and-harvest-data-2026
+  - name: Zenodo record (DOI 10.5281/zenodo.24760233)
+    access_url: https://doi.org/10.5281/zenodo.24760233
+references:
+  - title: LagarLab wine harvest calendar
+    reference: https://lagarlab.com/calendario-vendimial/en/
